@@ -6,25 +6,57 @@
     <title>Crows</title>
 </head>
 <style>
-   .logo{
-    width: 100px;
-    height: auto;
+   
+    .logo img{
+        height: 170px;
+        width: auto;
+        border-radius: 50%;
+        object-fit: cover   ;
 
-   }
+    }
+    .logo{
+        position: absolute;
+        left: 40px;
+        top: 60px;
+    }
+
+
    body{
         background: black;
-        color: white;
+        color: white;   
     }
     header{
+        background-color: #313131;
         color: #ffc540;
+        text-align: center;
+        font-size: 30px;
+    }
+    nav{
+        display: flex;
+        width: 100%;
+        margin-top: 20px;
+    }
+
+    nav a{
+        flex:1;
+        font-size: 40px;
+    }
+    a:link{
+        color: white;
+    }
+    
+    footer{ 
+        color: black;
+        background-color: #939393;
         text-align: center;
     }
 </style>
+<header>
 <body> 
-    <div id="logo">
+    <div class="logo">
             <img src="Images/crowcawmentary_logo.jpg" alt="crowcawmentary_logo">
         </div> 
-    <header>
+    
         
         
         <h1>Crow Cawmentary</h1>
