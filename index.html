@@ -19,12 +19,21 @@
         left: 40px;
         top: 60px;
     }
+    #crows_pic{
+        width: 100%;
+        height: auto;
+        display: block;
+        border-radius: 50px;
+        border: #939393 5px solid;
+    }
+    
 
 
    body{
         background: black;
         color: white;   
-    }
+        font-size: 32pt
+   }
     header{
         background-color: #313131;
         color: #ffc540;
@@ -35,21 +44,55 @@
         display: flex;
         width: 100%;
         margin-top: 20px;
+        background-color: #939393;
+        color: white;
+        border-radius: 10px;
     }
 
     nav a{
         flex:1;
         font-size: 40px;
+        color:white
     }
     a:link{
         color: white;
     }
+   
+    .welcome {
+    display: grid;
+    grid-template-columns: 55% 45%;
+    background-color: #303030;
+}
+
+.heading {
+    padding: 25px;
+    color: white;
+}
+
+.heading h1 {
+    color: #e9bc57;
+}
+
+.heading p {
+    line-height: 1.6;
+}
+
+.heading_img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 25px;
+    border: 5px #939393 solid
+}
+        
     
     footer{ 
         color: black;
         background-color: #939393;
         text-align: center;
-    }
+        border-radius: 25px;
+}
+    
 </style>
 <header>
 <body> 
@@ -68,12 +111,27 @@
             <a href="page2.html">Biology</a>
         </nav>
     </header>
-    <h1>Welcome</h1>
-    <P>Black iridescent feathers, short but hardy beaks, and beady discerning eyes. There are many black birds out there, but few quite as distinctive as the crow. As an animal that's adapted to live in modern society, it's only natural to become curious about one’s feathered neighbor. Whether you've always been curious about these mysterious birds or are simply looking to learn something new, there's much more to crows than meets the eye. Often surrounded by mystery, superstition, and curiosity, crows have captured human attention for centuries through their striking appearance, unique behaviors, and remarkable intelligence. But how much of what we believe about them is actually true? Throughout Crow Cawmentary, you'll have the opportunity to explore both the myths and realities surrounding crows. Discover the origins of their reputation and the superstitions that have shaped how society views them, while also learning about their biology, behaviors, and extraordinary intelligence. 
+     <img id="crows_pic" src="Images/Many_o_crows.jpg" alt="Many_o_crows">
+   
+   
+     
+    <div class="welcome">
+        <div class="heading"> 
+    
+            <h1>Welcome</h1>
 
- </P>
-    <img src="Images/Many_o_crows.jpg" alt="Many_o_crows">
-    <img src="Images/Bird_inda_tree.jpg" alt="Bird_inda_tree">
+             <P>Black iridescent feathers, short but hardy beaks, and beady discerning eyes. 
+            There are many black birds out there, but few quite as distinctive as the crow. 
+            As an animal that's adapted to live in modern society, it's only natural to become curious about one’s feathered neighbor. Whether you've always been curious about these mysterious birds or are simply looking to learn something new, there's much more to crows than meets the eye. Often surrounded by mystery, superstition, and curiosity, crows have captured human attention for centuries through their striking appearance, unique behaviors, and remarkable intelligence. But how much of what we believe about them is actually true? Throughout Crow Cawmentary, you'll have the opportunity to explore both the myths and realities surrounding crows. Discover the origins of their reputation and the superstitions that have shaped how society views them, while also learning about their biology, behaviors, and extraordinary intelligence. 
+            </P>
+        </div>
+            
+        <img class="heading_img" src="Images/Bird_inda_tree.jpg" alt="Bird_inda_tree">
+    </div>
+    </body>
+ 
+    
+    
  <footer>
     &copy; Crow Cawmentary 2026 <br>
     <a href="https://webmailbyui.sharepoint.com/:w:/r/sites/WebFundamentals-Project00/_layouts/15/Doc.aspx?action=edit&sourcedoc=%7Bfb8db30b-88ad-4056-b0b7-7400a5cae70b%7D&wdExp=TEAMS-TREATMENT&web=1&isSPOFile=1&ovuser=e6ac1d1f-d695-4ef1-91d4-94cddef8be11%2Csamueltys268yt%40byui.edu&clickparams=eyJBcHBOYW1lIjoiVGVhbXMtV2ViIiwiQXBwVmVyc2lvbiI6IjE0MTUvMjYxMTAxMDA3MTYifQ%3D%3D">Site Plan</a>
